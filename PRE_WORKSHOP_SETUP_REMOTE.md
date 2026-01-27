@@ -57,13 +57,13 @@ python3 --version
 
 ```bash
 # Clone the repository
-git clone https://github.com/DataGrokr/ai-workshop-module1.git
+git clone https://github.com/ngainedi-dg/ai-workshop-module1.git
 cd ai-workshop-module1
 ```
 
 ### Option B: Download ZIP
 
-1. Go to: `https://github.com/DataGrokr/ai-workshop-module1`
+1. Go to: `https://github.com/ngainedi-dg/ai-workshop-module1`
 2. Click "Code" → "Download ZIP"
 3. Extract to your preferred location
 4. Open terminal in that folder
@@ -201,49 +201,7 @@ Any text editor works! Just ensure you can:
 
 ---
 
-## Step 9: Remote Workshop Setup
 
-### Test Your Equipment
-
-**Audio/Video Test** (Required):
-1. Join this test meeting: [Microsoft Teams Test Call](https://www.microsoft.com/en-us/microsoft-teams/test-call)
-2. Verify your camera and microphone work
-3. Test your speakers/headphones
-
-**Recommended Setup**:
-- 🎧 **Headphones** - Reduces echo and background noise
-- 🖥️ **Two monitors** - One for Teams, one for coding (if available)
-- 📶 **Stable internet** - Close bandwidth-heavy apps (Netflix, downloads)
-- 🤫 **Quiet space** - Find a location with minimal interruptions
-- 🔌 **Power supply** - Keep laptop plugged in (2 hour session)
-
-### Workspace Setup
-
-On workshop day, you'll need:
-- **Screen 1 (or top half)**: Teams meeting
-- **Screen 2 (or bottom half)**: VS Code / Terminal
-- **Browser**: Claude.ai in a separate tab
-
-**Pro tip**: Practice this layout now so it's comfortable during the workshop.
-
----
-
-## Step 10: Join Pre-Workshop Help Session (Optional)
-
-**Having trouble with setup?**
-
-Join our **optional setup help session**:
-- **Date**: [DATE]
-- **Time**: [TIME]
-- **Duration**: 30 minutes
-- **Link**: [TEAMS LINK]
-
-Come with:
-- Your setup verification output (screenshot)
-- Any error messages you encountered
-- Questions about the setup process
-
----
 
 ## Common Issues & Solutions
 
@@ -278,13 +236,6 @@ python data/init_db.py
 - Try: `curl https://jsonplaceholder.typicode.com/users`
 - If behind corporate firewall, contact IT
 
-### Issue: Teams test call doesn't work
-**Solution**:
-- Update Teams to latest version
-- Check firewall/VPN settings
-- Test on different network (mobile hotspot)
-- Contact workshop organizer for backup plan
-
 ---
 
 ## Workshop Day Checklist
@@ -295,35 +246,13 @@ Before joining the workshop:
 - ✅ Claude.ai account ready and tested
 - ✅ Text editor/IDE open with project
 - ✅ Terminal ready with virtual environment activated
-- ✅ Headphones connected
-- ✅ Camera/microphone tested
-- ✅ Teams meeting link saved
-- ✅ Quiet space secured
-- ✅ Laptop plugged in
-- ✅ Other applications closed
 
 **Join 5 minutes early** to:
 - Test audio/video one more time
 - Get comfortable with screen layout
 - Ask any last-minute questions
-
 ---
 
-## Still Having Issues?
-
-**Slack Channel**: #ai-workshop-module1 (post your question)  
-**Email**: training@datagrokr.com  
-**Subject**: "Workshop Setup Help - [Your Name]"
-
-Please include:
-- Operating system (Mac/Windows/Linux)
-- Python version: `python --version`
-- Error message (screenshot or copy-paste)
-- Output of setup_verification.py (if it ran)
-
-**Pre-workshop help session**: See Step 10 above
-
----
 
 ## What's Next?
 
