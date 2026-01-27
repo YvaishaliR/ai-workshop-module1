@@ -25,17 +25,21 @@ By the end of this module, you will:
 
 ```
 ai-workshop-module1/
-├── README.md                 # This file
-├── PRE_WORKSHOP_SETUP.md     # Detailed setup instructions
-├── requirements.txt          # Python dependencies
-├── setup_verification.py     # Script to verify your setup
+├── README.md                      # This file
+├── PRE_WORKSHOP_SETUP.md          # Detailed setup instructions (in-person)
+├── PRE_WORKSHOP_SETUP_REMOTE.md   # Detailed setup instructions (remote)
+├── requirements.txt               # Python dependencies
+├── setup_verification.py          # Script to verify your setup
 ├── src/
-│   └── pipeline.py          # Main pipeline code (you'll build this)
+│   ├── __init__.py
+│   ├── pipeline_round1.py        # Round 1: Naive approach (you'll build this)
+│   └── pipeline_round2.py        # Round 2: Disciplined approach (you'll build this)
 ├── data/
-│   ├── init_db.py           # Database initialization script
-│   └── users.db             # SQLite database (created by init_db.py)
+│   ├── init_db.py                # Database initialization script
+│   └── users.db                  # SQLite database (created by init_db.py)
 └── tests/
-    └── test_pipeline.py     # Test file (you'll add tests here)
+    ├── test_pipeline_round1.py   # Tests for Round 1 (optional)
+    └── test_pipeline_round2.py   # Tests for Round 2 (you'll add tests here)
 ```
 
 ---
@@ -81,14 +85,20 @@ You should see: ✅ **All checks passed! You're ready for the workshop.**
 ## Workshop Format
 
 ### Round 1: The Naive Approach (30 minutes)
+**File: `src/pipeline_round1.py`**
+
 Ask Claude to build the entire pipeline at once. Experience the challenges of debugging code generated in bulk.
 
 ### Round 2: The Disciplined Approach (60 minutes)
+**File: `src/pipeline_round2.py`**
+
 Follow the **Plan → Build → Verify → Integrate** loop:
 1. **Plan** (10 min): Break down into functions
 2. **Build** (25 min): Generate one function at a time
 3. **Verify** (15 min): Test each function independently
 4. **Integrate** (10 min): Connect verified pieces
+
+**Note:** Round 2 is a **fresh start** - you won't continue from Round 1. This lets you compare both approaches side-by-side after the workshop.
 
 ---
 
@@ -113,9 +123,10 @@ We'll use the **JSONPlaceholder API** - a free fake REST API for testing:
 ## Need Help?
 
 If you encounter issues during setup:
-1. Check `PRE_WORKSHOP_SETUP.md` for detailed troubleshooting
+1. Check `PRE_WORKSHOP_SETUP.md` (or `PRE_WORKSHOP_SETUP_REMOTE.md`) for detailed troubleshooting
 2. Reach out to the workshop facilitator
-3. Arrive 15 minutes early on workshop day for setup assistance
+3. **Remote workshops:** Join the optional setup help session
+4. **In-person workshops:** Arrive 15 minutes early for setup assistance
 
 ---
 
@@ -123,4 +134,4 @@ If you encounter issues during setup:
 
 DataGrokr is a cloud-agnostic data and GenAI engineering firm helping enterprises build scalable data solutions.
 
-**Workshop Contact**: training@datagrokr.co
+**Workshop Contact**: training@datagrokr.com
